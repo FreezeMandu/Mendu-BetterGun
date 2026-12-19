@@ -1055,7 +1055,7 @@
       "PrecisionDamageMulti": 0.8,
       "DefaultClipSize": 18,
       "DefaultReloadTime": 3.3,
-      "CostOfBullet": 1.7,
+      "CostOfBullet": 1.9,
       "ShotDelay": 0.24,
       "ShellCasingSize": 1.0,
       "ShellCasingSpeedRange": {
@@ -1346,7 +1346,7 @@
       "PrecisionDamageMulti": 1.0,
       "DefaultClipSize": 100,
       "DefaultReloadTime": 3.4,
-      "CostOfBullet": 0.5,
+      "CostOfBullet": 0.45,
       "ShotDelay": 0.075,
       "ShellCasingSize": 1.0,
       "ShellCasingSpeedRange": {
@@ -1638,7 +1638,7 @@
       "DefaultClipSize": 16,
       "DefaultReloadTime": 2.15,
       "CostOfBullet": 2.0,
-      "ShotDelay": 0.08,
+      "ShotDelay": 0.07,
       "ShellCasingSize": 1.0,
       "ShellCasingSpeedRange": {
         "x": 3.0,
@@ -1762,7 +1762,7 @@
         "sqrMagnitude": 34.0
       },
       "PiercingBullets": true,
-      "PiercingDamageCountLimit": 1,
+      "PiercingDamageCountLimit": 2,
       "HipFireSpread": 7.0,
       "AimSpread": 0.0,
       "EquipTransitionTime": 0.8,
@@ -1934,7 +1934,7 @@
       "PrecisionDamageMulti": 0.5,
       "DefaultClipSize": 6,
       "DefaultReloadTime": 2.6,
-      "CostOfBullet": 3.0,
+      "CostOfBullet": 3.3,
       "ShotDelay": 0.55,
       "ShellCasingSize": 1.0,
       "ShellCasingSpeedRange": {
@@ -1962,7 +1962,7 @@
         "sqrMagnitude": 34.0
       },
       "PiercingBullets": true,
-      "PiercingDamageCountLimit": 1,
+      "PiercingDamageCountLimit": 2,
       "HipFireSpread": 2.0,
       "AimSpread": 0.0,
       "EquipTransitionTime": 0.4,
@@ -2156,8 +2156,8 @@
         "sqrMagnitude": 34.0
       },
       "PiercingBullets": true,
-      "PiercingDamageCountLimit": 1,
-      "HipFireSpread": 8.0,
+      "PiercingDamageCountLimit": 2,
+      "HipFireSpread": 7.0,
       "AimSpread": 10.0,
       "EquipTransitionTime": 1.0,
       "EquipSequence": [
@@ -2225,7 +2225,7 @@
       "PrecisionDamageMulti": 0.7,
       "DefaultClipSize": 15,
       "DefaultReloadTime": 2.6,
-      "CostOfBullet": 1.4,
+      "CostOfBullet": 1.6,
       "ShotDelay": 0.25,
       "ShellCasingSize": 1.0,
       "ShellCasingSpeedRange": {
@@ -2425,7 +2425,7 @@
       "PrecisionDamageMulti": 1.0,
       "DefaultClipSize": 8,
       "DefaultReloadTime": 1.6,
-      "CostOfBullet": 1.5,
+      "CostOfBullet": 1.8,
       "ShotDelay": 0.1,
       "ShellCasingSize": 1.0,
       "ShellCasingSpeedRange": {
@@ -2522,7 +2522,7 @@
       "PrecisionDamageMulti": 1.1,
       "DefaultClipSize": 7,
       "DefaultReloadTime": 2.2,
-      "CostOfBullet": 2.3,
+      "CostOfBullet": 2.7,
       "ShotDelay": 0.2,
       "ShellCasingSize": 1.0,
       "ShellCasingSpeedRange": {
@@ -3777,7 +3777,7 @@
       "PrecisionDamageMulti": 1.0,
       "DefaultClipSize": 10,
       "DefaultReloadTime": 3.0,
-      "CostOfBullet": 1.7,
+      "CostOfBullet": 1.4,
       "ShotDelay": 0.8,
       "ShellCasingSize": 1.0,
       "ShellCasingSpeedRange": {

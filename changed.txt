@@ -1,0 +1,12 @@
+[0.7.1]
+Revolver(-), COB -> 1.8
+HEL Gun(-), COB 1.7 -> 1.9
+Combat Shotgun(-), COB 1.4 -> 1.6
+HEL Revolver(-), COB 2.3 -> 2.7
+
+Choke Shotgun(+), Piercing 1 -> 2
+Sniper(+), Piercing 1 -> 2
+Veruta Machinegun(+), COB 0.5 -> 0.45
+Shotgun Sentry(+), COB 1.7 -> 1.4
+Double Tap Rifle(+), ShotDelay 0.08 -> 0.07
+HEL Slug Shotgun(+), COB 3.0 -> 3.3, Piercing 1 -> 2
